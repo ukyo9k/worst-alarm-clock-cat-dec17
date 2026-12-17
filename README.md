@@ -6,6 +6,8 @@
 
 Bounty: https://make.fun/c/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3
 
+Bounty page: https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3
+
 A caption-free cartoon: a frantic twin-bell alarm clock stands sinking into
 the belly of a huge orange cat, ringing its bells, clashing a cymbal in one
 hand and blasting an air horn at the cat's ear with the other, sweating and
